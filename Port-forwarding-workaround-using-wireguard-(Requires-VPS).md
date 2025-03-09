@@ -49,7 +49,7 @@ Then enter `systemctl enable npm`
 
 Now we are going to configure the client device, which will host the service that require the port forwarding. We will be doing this as if said client is a linux server device.
 
-if on a Debian based distribution, type in `apt install Wireguard` and wait for that to complete.
+if on a Debian based distribution, type in `apt install wireguard` and wait for that to complete.
 
 ## Step 5
 
