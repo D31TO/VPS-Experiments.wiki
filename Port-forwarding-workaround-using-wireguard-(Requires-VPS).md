@@ -2,7 +2,7 @@
 
 Any VPS that can support being a Wireguard server. Running an OS that supports Wireguard.
 
-(optional) A domain
+A domain
 
 A basic knowledge in Linux shell
 
@@ -63,7 +63,7 @@ Then make the device connect to the vpn with `systemctl enable --now wg-quick@wg
 
 ## Step 7
 
-If you have a domain you would like to use, make it so that it has an A record pointing to the IP address of the VPN server. This can then be used with NPM.
+With your domain, make it so that it has an A record pointing to the IP address of the VPN server. This can then be used with NPM.
 
 ## Step 8
 
