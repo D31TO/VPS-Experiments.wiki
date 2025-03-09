@@ -6,6 +6,8 @@ Any VPS that can support being a Wireguard server. Running an OS that supports W
 
 A basic knowledge in Linux shell
 
+For this tutorial I am using Ubuntu LTS 24.04.
+
 ## Step 1
 
 Install Wireguard server and configure it as needed.
