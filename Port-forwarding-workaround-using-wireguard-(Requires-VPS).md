@@ -43,6 +43,8 @@ Password: changeme
 Next we will create a systemctl system so that Nginx Proxy Manager starts at server launch. This can be done by creating a new file at 
 `/etc/systemd/system/` called `npm.service` and paste in the contents of [this](https://github.com/D31TO/VPS-Experiments/blob/master/tut1/npm.service). There is a part of the .service that needs to be edited to the path of where your NPM's docker-compose.yml is located.
 
+Then enter `systemctl enable npm`
+
 ## Step 4
 
 Now we are going to configure the client device, which will host the service that require the port forwarding. We will be doing this as if said client is a linux server device.
